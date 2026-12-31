@@ -1,13 +1,19 @@
 # Ciallo～(∠・ω< )⌒★!
+[![github](https://img.shields.io/badge/Github-CialloAWA-000000?logo=github)](https://github.com/iamVovaLU/CialloAWA)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)  
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=white&style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=flat-square)
 ```
 /\_/\___
 |OwO|  |~Myau
 |/^|/‾‾/
 ```
+# **目前项目还在开发,以下所有README内容均为目标而非已实现的功能**
+
 'CialloAWA'
 
 一个用Python开发的使用OpenAI-API接口的AI聊天客户端>:3
-没有任何遥测无任何追踪器的MIT开源项目
+没有任何遥测无任何追踪器的MIT开源小项目
 
 OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口的AI如几乎所有的本地模型与线上模型
 
@@ -20,7 +26,7 @@ OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口�
 - 完全没有任何聊天限制   - (线上模型具体看服务商,本地模型选得好就没问题)
 - 完全离线隐私   - (前提使用本地AI,但是这个程序本身不会上传任何东西到奇怪的服务器等O.o,完全存储在本地) 
 - 大量自定义  - 大量自定义和配置表和角色设定功能
-- 支持从 `SillyTavern` 的 PNG/JSON 角色卡转为 AWA-Card 导入进 CialloAWA *(不完全支持)*
+- 支持从 `SillyTavern` 的 PNG/JSON 角色卡转为 AWA-Card 导入进 CialloAWA *(不会完全支持)*
 - 记忆(让每个角色长时间的记住你)
     - **向量化记忆库**(向量|依赖文本嵌入模型,推荐*qwen3-embedding:0.6b*)
     - **睡眠记忆**(文本|依赖大语言模型做整理和摘要)
