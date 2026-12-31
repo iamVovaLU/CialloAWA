@@ -1,0 +1,32 @@
+[project]
+name = "CialloAWA"
+version = "0.1.0"
+description = "本地/加密/隐私/开源/无追踪的AI聊天角色扮演客户端>:P"
+readme = "README.md"
+authors = [
+    { name = "VovaLU", email = "vova1525@foxmail.com" }
+]
+requires-python = ">=3.12.7"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "cryptography>=51.0.1",
+    "httpx>=0.29.0",
+    "loguru>=0.8.0",
+    "msgpack>=1.2.4",
+    "numpy>=2.6.0",
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+    "tomlkit>=0.15.3",
+    "xxhash>=4.1.0",
+    "zstandard>=0.26.0",
+]
+
+[project.scripts]
+ciallo = "ciallo.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ciallo"
