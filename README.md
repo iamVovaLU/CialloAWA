@@ -28,7 +28,7 @@ OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口�
 - 大量自定义  - 大量自定义和配置表和角色设定功能
 - 支持从 `SillyTavern` 的 PNG/JSON 角色卡转为 AWA-Card 导入进 CialloAWA *(不会完全支持)*
 - 记忆(让每个角色长时间的记住你)
-    - **向量化记忆库**(向量|依赖文本嵌入模型,推荐*qwen3-embedding:0.6b*)
+    - **向量化记忆库**(向量|依赖文本嵌入模型)
     - **睡眠记忆**(文本|依赖大语言模型做整理和摘要)
 - 世界书(正则匹配)   - 支持庞大世界观
 - 每个角色独立会话独立记忆独立配置   - 角色不串记忆不串配置
@@ -73,7 +73,7 @@ OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口�
 依赖项
 ---
 - httpx
-    - MCP功能/CiaoAWA服务/OpenAI-API调用
+    - MCP功能/CiaoAWA服务/OpenAI-API调用/爬虫
 - aiofiles
     - 用于异步文件读写
 - cryptography
@@ -93,10 +93,13 @@ OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口�
 - zstandard
     - 压缩
 - numpy
-    - 向量化求余弦等
+    - 向量化求余弦(相似度对比的基础)等
+- beautifulsoup4+lxml
+    - 爬虫解析,比如tools.web接口进行爬虫解析为AI返回整理后的搜索结果
 
 (
     如果想要搞本地AI模型建议使用*igorls/gemma-4-E4B-it-heretic-GGUF (较平衡,实测可在GTX1070几乎流畅使用)* 或 更好的模型 或 解除限制的模型 使用
     *_⚠️:这个模型是个人在用的比较好用且门槛低的模型,但并不是最优解,该模型或许并不适合您的需求_*
+    向量化模型则推荐*qwen3-embedding:0.6b*算是我一个比较常用的向量化模型了,挺够用的
 )
 
