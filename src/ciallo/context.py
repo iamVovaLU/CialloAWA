@@ -15,7 +15,7 @@ ciallo.context | 上下文
 from pathlib import Path
 import os
 #
-from ciallo.errors import EnvironmentError
+from ciallo.errors import EnvironmentError,UnearthlyError
 
 # ---- 环境变量 | 仅用于context内的处理,不应该被其他模块引用
 env_local_appdata: str | None = os.environ.get("LOCALAPPDATA")
@@ -26,6 +26,7 @@ SUPPORTED_PLATFORMS: tuple[str,...] = ("linux", "win32") # 支持的平台
     # 于此同时反常理的是Linux是第一支持梯队,其次是Windows
     # 因为我在早些时间差不多10多个月前吧我就从Windows转头开始用Linux
     # 全家唯一还在用windows就是我父母,所以windows的支持基本都依赖父母的两台电脑
+    # 即便要用Python写其他的支持基本
 
 # ---- CONTEXT
 class Paths:
@@ -38,9 +39,11 @@ class Paths:
 
     if os.name == "nt":
             if not env_local_appdata:
-                raise EnvironmentError("environment variable 'LOCALAPPDATA' does not exist. This is just absurd...:/")
+                raise EnvironmentError("'LOCALAPPDATA'环境变量并不存在:/...这简直太扯淡了")
             appdata: Path = Path(env_local_appdata)
-    else:
+    elif os.name == "posix":
         appdata = Path.home() / ".ciallo"
+    else:
+        raise UnearthlyError("什么叫做他妈的仅支持SUPPORTED_PLATFORMS内平台os.name却不是nt和posix!? 在他吗的逗我吗")
     # |
     config: Path = appdata / "config"

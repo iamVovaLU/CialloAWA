@@ -3,6 +3,8 @@ name = "CialloAWA"
 version = "0.1.0"
 description = "本地/加密/隐私/开源/无追踪的AI聊天角色扮演客户端>:P"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "VovaLU", email = "vova1525@foxmail.com" }
 ]
@@ -16,6 +18,7 @@ dependencies = [
     "lxml>=6.2.1",
     "msgpack>=1.2.4",
     "numpy>=2.6.0",
+    "picows>=2.3.2",
     "rich>=15.0.0",
     "textual>=8.2.8",
     "tomlkit>=0.15.3",

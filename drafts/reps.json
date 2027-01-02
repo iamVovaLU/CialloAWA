@@ -1,0 +1,22 @@
+{
+    "id": "chatcmpl-960",
+    "object": "chat.completion",
+    "created": 1798821062,
+    "model": "igorls/gemma-4-E4B-it-heretic-GGUF:latest",
+    "system_fingerprint": "fp_ollama",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "HTTP 是一种用于在客户端（如浏览器）和服务器之间传输信息的应用层协议。"
+            },
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "prompt_tokens": 29,
+        "completion_tokens": 20,
+        "total_tokens": 49
+    }
+}

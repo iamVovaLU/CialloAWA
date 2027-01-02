@@ -1,6 +1,7 @@
 # Ciallo～(∠・ω< )⌒★!
 [![github](https://img.shields.io/badge/Github-CialloAWA-000000?logo=github)](https://github.com/iamVovaLU/CialloAWA)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)  
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)  
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=white&style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=flat-square)
 ```
@@ -8,7 +9,8 @@
 |OwO|  |~Myau
 |/^|/‾‾/
 ```
-# **目前项目还在开发,以下所有README内容均为目标而非已实现的功能**
+
+# **目前项目还在开发,以下所有README内容均为目标而非已实现的功能，但因为是自用项目我下面写的所有东西都是我所需要的，所以迟早都会写出来**
 
 'CialloAWA'
 
@@ -96,6 +98,10 @@ OpenAI-API意味着什么? 意味着您可以使用任何支持OpenAI API接口�
     - 向量化求余弦(相似度对比的基础)等
 - beautifulsoup4+lxml
     - 爬虫解析,比如tools.web接口进行爬虫解析为AI返回整理后的搜索结果
+- picows
+    - Websocket服务器
+    - Client:连接CiaoAWA服务
+    - Server:未来的客户端API(利用手机上第三方客户端连接该电脑上客户端的Websocket服务接口)
 
 (
     如果想要搞本地AI模型建议使用*igorls/gemma-4-E4B-it-heretic-GGUF (较平衡,实测可在GTX1070几乎流畅使用)* 或 更好的模型 或 解除限制的模型 使用
